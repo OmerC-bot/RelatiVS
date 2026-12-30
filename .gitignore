@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+certs/server.key
+*.db
+pending_results.jsonl
